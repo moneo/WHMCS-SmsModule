@@ -34,6 +34,8 @@ $_ADDONLANG['route'] = "SMS Delivery Route (e.g: 4)";
 $_ADDONLANG['flash'] = "Flash SMS (Yes=1/No=0)";
 $_ADDONLANG['unicode'] = "Unicode SMS (Yes=1/No=0)";
 $_ADDONLANG['ignoreNdnc'] = "Ignore NDNC Numbers? (Yes=1/No=0)";
+$_ADDONLANG['apikey'] = "API Key";
+$_ADDONLANG['linenumber'] = "Line Number";
 
 // Templates
 $_ADDONLANG['parameter'] = "Variables:";

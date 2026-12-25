@@ -34,6 +34,8 @@ $_ADDONLANG['route'] = "Маршрут SMS (напр.: 4)";
 $_ADDONLANG['flash'] = "Flash SMS (Да=1/Нет=0)";
 $_ADDONLANG['unicode'] = "Unicode SMS (Да=1/Нет=0)";
 $_ADDONLANG['ignoreNdnc'] = "Игнорировать NDNC номера? (Да=1/Нет=0)";
+$_ADDONLANG['apikey'] = "API-ключ";
+$_ADDONLANG['linenumber'] = "Номер линии";
 
 // Шаблоны
 $_ADDONLANG['parameter'] = "Переменные:";
