@@ -34,6 +34,8 @@ $_ADDONLANG['route'] = "SMS Teslimat Güzergahı (ör: 4)";
 $_ADDONLANG['flash'] = "Flash SMS (Evet=1/Hayır=0)";
 $_ADDONLANG['unicode'] = "Unicode SMS (Evet=1/Hayır=0)";
 $_ADDONLANG['ignoreNdnc'] = "NDNC Numaralarını Yoksay? (Evet=1/Hayır=0)";
+$_ADDONLANG['apikey'] = "API Anahtarı";
+$_ADDONLANG['linenumber'] = "Hat Numarası";
 
 // Şablonlar
 $_ADDONLANG['parameter'] = "Değişkenler:";

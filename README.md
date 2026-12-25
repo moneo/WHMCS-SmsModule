@@ -12,7 +12,7 @@ An open-source, feature-rich SMS notification addon for WHMCS. Automatically sen
 ## Features
 
 - **27+ automated hooks** covering all major WHMCS events
-- **14 SMS gateway providers** supported out of the box
+- **15 SMS gateway providers** supported out of the box
 - **Client and Admin notifications** with separate template management
 - **Template variables** for personalized messages
 - **Bulk SMS sending** to all opted-in clients
@@ -66,6 +66,7 @@ An open-source, feature-rich SMS notification addon for WHMCS. Automatically sen
 | SendSms.ro | Romania / Global | [sendsms.ro](https://www.sendsms.ro) |
 | Route SMS | Global | - |
 | OneTouchSMS | Global | - |
+| Faraz SMS | Iran | [farazsms.com](https://farazsms.com) |
 
 ## Supported Hooks
 
